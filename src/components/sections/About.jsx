@@ -1,6 +1,7 @@
 import { ArrowRight } from "lucide-react";
 import GoldButton from "../ui/GoldButton";
 import Reveal from "../ui/Reveal";
+import logo from "../../assets/logo-artes-ferros.jpg";
 
 export default function About() {
   return (
@@ -28,12 +29,13 @@ export default function About() {
         </Reveal>
 
         <Reveal delayMs={150} className="order-1 lg:order-2">
-          <div className="relative aspect-square sm:aspect-[4/3] lg:aspect-square rounded-2xl border-gold-thin overflow-hidden bg-gradient-to-br from-graphite-900 via-graphite-950 to-black flex items-center justify-center">
+          <div className="relative aspect-square sm:aspect-[4/3] lg:aspect-square rounded-2xl border-gold-thin overflow-hidden bg-gradient-to-br from-graphite-900 via-graphite-950 to-black flex items-center justify-center p-10 sm:p-14">
             <div className="absolute inset-0 bg-[radial-gradient(circle_at_70%_30%,rgba(212,175,55,0.12),transparent_60%)]" />
-            <div className="absolute bottom-0 w-2/3 h-1/4 bg-gradient-to-t from-gold-400/10 to-transparent blur-2xl" />
-            <span className="relative font-serif text-gradient-gold text-[8rem] sm:text-[10rem] leading-none select-none drop-shadow-[0_0_35px_rgba(212,175,55,0.35)]">
-              AF
-            </span>
+            <img
+              src={logo}
+              alt="Selo Artes & Ferros Serralheria"
+              className="relative w-full h-full max-w-xs object-contain drop-shadow-[0_0_35px_rgba(212,175,55,0.25)]"
+            />
           </div>
         </Reveal>
       </div>
